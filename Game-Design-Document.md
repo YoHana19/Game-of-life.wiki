@@ -20,13 +20,13 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+To create an interesting shape-changing. To find as many simple initial arrangements which will turn to be unexpected arrangements as you can.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+You decide initial positions of "lives", then just see how it will be transformed continuously. You find these changing transformation interesting and would try other initial arrangements.
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+nothing
 
 [Back to top ^](#)
 
@@ -35,16 +35,23 @@
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* Gamescene
+objects: Grid, life, scope
+button: Play, Pause
+label: Generation, Population
+
+Each lives can be occupied in one grid. Lives will survive or die based on the rule about the number of neighbors.
+Generation and Population are counted continuously.
+You can see how it work one by one using scope object(button). 
 
 #### Controls/Input
-[describe the control scheme used in the game]
+You can put lives on any position of the grid you touch.
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * Gamescene
 * SKS
-  * [list SKS files you will need to create]
+  * Gamescene
 
 [Back to top ^](#)
 
